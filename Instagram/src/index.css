@@ -1,0 +1,283 @@
+/* ========== GLOBAL ========== */
+
+body {
+  margin: 0;
+  background-color: #fafafa;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Helvetica, Arial, sans-serif;
+  color: #262626;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+input,
+textarea {
+  outline: none;
+  box-shadow: none !important;
+}
+
+/* ========== LAYOUT ========== */
+
+.main-layout {
+  display: flex;
+}
+
+/* ========== SIDEBAR ========== */
+
+.insta-sidebar {
+  width: 250px;
+  height: 100vh;
+  padding: 25px 20px;
+  border-right: 1px solid #dbdbdb;
+  background-color: white;
+  position: sticky;
+  top: 0;
+}
+
+.insta-logo {
+  font-family: cursive;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+
+.insta-menu-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 10px;
+  margin-bottom: 5px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.insta-menu-item:hover {
+  background-color: #f2f2f2;
+}
+
+.insta-menu-item.active {
+  font-weight: 600;
+}
+
+.insta-menu-item i {
+  font-size: 22px;
+}
+
+/* ========== FEED ========== */
+
+.feed-container {
+  width: 100%;
+  max-width: 470px;
+  margin: auto;
+  padding: 20px 0;
+}
+
+/* ========== STORY SECTION ========== */
+
+.story {
+  display: flex;
+  overflow-x: auto;
+  padding: 15px 0;
+  gap: 15px;
+}
+
+.story::-webkit-scrollbar {
+  display: none;
+}
+
+.story-item {
+  text-align: center;
+  cursor: pointer;
+}
+
+.gradient-border {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf
+  );
+}
+
+.story-dp {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: white;
+}
+
+.story-item p {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* ========== POST CARD ========== */
+
+.card {
+  border: 1px solid #dbdbdb !important;
+  border-radius: 10px !important;
+  margin-bottom: 20px;
+}
+
+.card-header {
+  background: white !important;
+  border-bottom: none !important;
+  font-weight: 600;
+}
+
+.card-img-top {
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.card-body {
+  padding: 12px 15px;
+}
+
+.card-body i {
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card-body i:hover {
+  opacity: 0.6;
+}
+
+/* Comment Input */
+
+.comment-input {
+  border-top: 1px solid #dbdbdb;
+  padding-top: 10px;
+}
+
+.comment-input input {
+  border: none;
+  font-size: 14px;
+}
+
+.comment-input button {
+  font-weight: 600;
+}
+
+/* ========== EXPLORE GRID ========== */
+
+.explore-grid img {
+  border-radius: 5px;
+  transition: 0.2s ease;
+}
+
+.explore-grid img:hover {
+  opacity: 0.8;
+}
+
+/* ========== MESSAGES ========== */
+
+.message-item {
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.message-item:hover {
+  background-color: #f2f2f2;
+}
+
+/* ========== PROFILE PAGE ========== */
+
+.profile-header img {
+  border-radius: 50%;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.profile-stats div {
+  text-align: center;
+}
+
+/* ========== CREATE PAGE ========== */
+
+.create-preview img {
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* ========== MODAL ========== */
+
+.modal-content {
+  background: transparent !important;
+  border: none !important;
+}
+
+.modal img {
+  border-radius: 10px;
+}
+
+/* ========== DARK MODE ========== */
+
+.dark-mode {
+  background-color: #000;
+  color: white;
+}
+
+.dark-mode .insta-sidebar {
+  background-color: #000;
+  border-color: #333;
+}
+
+.dark-mode .insta-menu-item:hover {
+  background-color: #1a1a1a;
+}
+
+.dark-mode .card {
+  background-color: #121212;
+  border-color: #333 !important;
+  color: white;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+  background-color: #121212;
+  color: white;
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 992px) {
+  .insta-sidebar {
+    width: 80px;
+  }
+
+  .insta-menu-item span,
+  .insta-logo {
+    display: none;
+  }
+
+  .insta-menu-item {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .insta-sidebar {
+    display: none;
+  }
+
+  .feed-container {
+    max-width: 100%;
+    padding: 10px;
+  }
+}
